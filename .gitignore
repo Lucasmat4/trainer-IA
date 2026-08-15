@@ -1,0 +1,28 @@
+# Secrets / local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service-account*.json
+
+# Datasets and model artifacts
+imagens/
+data/
+*.tar.gz
+*.zip
+*.h5
+*.keras
+*.weights
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
