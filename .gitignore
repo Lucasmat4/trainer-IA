@@ -1,0 +1,13 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# datasets and trained models are not versioned
+data/
+imagens/
+models/
+*.tar.gz
+*.keras
+*.h5
