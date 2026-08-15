@@ -1,0 +1,8 @@
+# Pinned versions so the notebook runs against a known-good, reviewed dependency set
+# instead of whatever the environment resolves at run time.
+# TensorFlow 2.15 ships Keras 2.15, which provides the keras.preprocessing.image API
+# used by the notebook.
+tensorflow==2.15.1
+numpy==1.26.4
+matplotlib==3.8.4
+pillow==10.3.0
